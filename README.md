@@ -4,7 +4,7 @@
 
 The entire game—including its 3D environment, enemy AI, weapon mechanics, physics, particle effects, and mobile/desktop controls—was created by a single person using **Google AI Mode** in just **17 prompts**.
 
----
+PLEASE NOTE: The game is currently available only in Russian.
 
 ## 🎮 Key Features
 
