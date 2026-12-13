@@ -1,0 +1,7 @@
+{
+  "appId": "com.shooter3d.game",
+  "appName": "Shooter3D",
+  "webDir": "dist",
+  "backgroundColor": "#000000",
+  "android": { "allowMixedContent": false }
+}
