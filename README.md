@@ -1,34 +1,29 @@
-# Shooter3D → APK
+# Shooter3D
 
-3D-шутер, упакованный в Android-приложение (Capacitor). Игра работает офлайн,
-подстраивается под размер и разрешение экрана, всегда в горизонтальной ориентации.
+**Shooter3D** is a 3D first-person arcade shooter game built entirely using **Google Generative Widget** technology. 
 
-## Как получить APK (через GitHub, без установки чего-либо на компьютер)
+The entire game—including its 3D environment, enemy AI, weapon mechanics, physics, particle effects, and mobile/desktop controls—was created by a single person using **Google AI Mode** in just **17 prompts**.
 
-1. Зайдите на github.com, создайте новый репозиторий (можно приватный).
-2. Нажмите **Add file → Upload files** и перетащите ВСЁ содержимое этой папки
-   (включая скрытую папку `.github`). Нажмите **Commit changes**.
-   Если папку `.github` перетащить не получается — создайте файл вручную:
-   **Add file → Create new file**, имя `.github/workflows/build-apk.yml`,
-   вставьте содержимое из одноимённого файла.
-3. Откройте вкладку **Actions**. Сборка запустится сама после загрузки;
-   либо выберите **Build APK → Run workflow**.
-4. Через 5–10 минут откройте завершённый запуск, внизу в разделе **Artifacts**
-   скачайте **Shooter3D-apk** (zip). Внутри — `app-debug.apk`.
-5. Перекиньте APK на телефон, откройте, разрешите установку из неизвестных
-   источников. Это обычная debug-сборка, подписанная отладочным ключом.
+---
 
-## Что адаптируется под телефон
+## 🎮 Key Features
 
-- холст занимает весь экран, системные панели скрыты, экран не гаснет;
-- отступы под вырез камеры и жесты (safe-area);
-- размер HUD, джойстика и кнопок масштабируется по короткой стороне экрана
-  (плюс ручная настройка «Малый / Средний / Крупный» в настройках игры);
-- разрешение 3D зависит от мощности устройства (слабые телефоны рендерят легче);
-- выбор оружия и статистика встроены в игровой экран;
-- при сворачивании приложения игра ставится на паузу.
+- **3D Arena & Environment:** Explore a stylized village and forest setting with houses, cover crates, rocks, and interactive ammo pickups.
+- **Arsenal & Combat:**
+  - **Rifle** — balanced semi-automatic accuracy.
+  - **Blaster** — high-impact energy rounds.
+  - **AK-47** — rapid-fire automatic assault rifle (unlockable).
+  - **Acid Thrower** — sprays corrosive streams that leave damaging acid puddles and apply poison over time (unlockable).
+- **Tactical Gear & Upgrades:** Use grenades, medkits, and speed stimulants in combat, or spend earned coins in the in-game shop to upgrade weapon damage, fire rate, and body armor.
+- **Enemy Variety:** Fight against agile Scouts, heavy Armored Fighters, and towering Arena Bosses.
+- **Customizable Graphics & Controls:**
+  - Switch between **Vector**, **Pixel**, and **Realistic** rendering modes (with dynamic shadows, procedural textures, fog, and bullet impacts).
+  - Full support for both **Touch / Virtual Joystick** (mobile-ready with landscape lock and safe-area support) and **PC (Keyboard + Mouse)** controls.
 
-## Локальный запуск (по желанию)
+## 📱 Building the Android APK
 
-    npm install
-    npm run dev
+This repository includes a pre-configured **GitHub Actions** workflow (`.github/workflows/build-apk.yml`) powered by Vite and Capacitor:
+
+1. Push changes to the `main` branch or manually trigger **Build APK** from the **Actions** tab.
+2. Once the build completes, download the **Shooter3D-apk** artifact from the workflow summary page.
+3. Extract the archive and install `app-debug.apk` on your Android device.
